@@ -9,7 +9,6 @@
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
-
 body{color:#222;line-height:1.6;background:#f7f9fc}
 
 nav{
@@ -39,10 +38,7 @@ background:#4fd1ff;color:#000;
 cursor:pointer;font-weight:600
 }
 
-section{
-max-width:1100px;margin:auto;
-padding:90px 20px
-}
+section{max-width:1100px;margin:auto;padding:90px 20px}
 
 .section-title{
 font-size:28px;
@@ -65,15 +61,11 @@ transition:.3s
 }
 .card:hover{transform:translateY(-6px)}
 
-.skill{
-margin:12px 0
-}
-.bar{
-height:10px;background:#e5e7eb;border-radius:6px
-}
-.fill{
-height:10px;background:#2563eb;border-radius:6px
-}
+.skill{margin:12px 0}
+.bar{height:10px;background:#e5e7eb;border-radius:6px}
+.fill{height:10px;background:#2563eb;border-radius:6px}
+
+.tech-list li{margin-bottom:6px}
 
 footer{
 background:#0b0f19;color:white;
@@ -96,6 +88,7 @@ nav{padding:12px 16px}
 <a href="#skills">Skills</a>
 <a href="#experience">Experience</a>
 <a href="#projects">Projects</a>
+<a href="#tech">Tech Stack</a>
 <a href="#education">Education</a>
 <a href="#contact">Contact</a>
 </div>
@@ -104,32 +97,29 @@ nav{padding:12px 16px}
 <section class="hero">
 <h1>Aravindh G</h1>
 <h2>Full Stack Java Developer & DevOps Engineer</h2>
-<p>3+ Years Experience • Cloud • Security • AI • Distributed Systems</p>
+<p>3+ Years • Microservices • Cloud • Cyber Security • AI</p>
 <button onclick="go('about')">View Profile</button>
 </section>
 
 <section id="about">
 <h3 class="section-title">About Me</h3>
 <p>
-Software Developer with 3+ years of experience building scalable enterprise
-applications using Java, Spring Boot, and cloud-native architectures.
-Strong DevOps and security background with Docker, Linux, AWS, Kafka,
-Elasticsearch, and MITRE ATT&CK based threat mapping. Also working with
-AI and LLM systems.
+Full Stack Java & DevOps Engineer with 3+ years experience building
+enterprise microservices, security analytics systems, and cloud-native
+applications. Specialized in Java Spring Boot, Kafka pipelines,
+Elasticsearch security monitoring, and MITRE ATT&CK based threat mapping.
 </p>
 </section>
 
 <section id="skills">
 <h3 class="section-title">Core Skills</h3>
 
-<div class="skill">Java / Spring Boot<div class="bar"><div class="fill" style="width:95%"></div></div></div>
-<div class="skill">Full Stack Web<div class="bar"><div class="fill" style="width:85%"></div></div></div>
-<div class="skill">Docker & DevOps<div class="bar"><div class="fill" style="width:88%"></div></div></div>
-<div class="skill">Linux & Cloud<div class="bar"><div class="fill" style="width:82%"></div></div></div>
-<div class="skill">Kafka / Zookeeper<div class="bar"><div class="fill" style="width:78%"></div></div></div>
-<div class="skill">Elasticsearch<div class="bar"><div class="fill" style="width:80%"></div></div></div>
-<div class="skill">AWS<div class="bar"><div class="fill" style="width:75%"></div></div></div>
-<div class="skill">AI & LLM<div class="bar"><div class="fill" style="width:72%"></div></div></div>
+<div class="skill">Java / Spring Boot Microservices<div class="bar"><div class="fill" style="width:95%"></div></div></div>
+<div class="skill">DevOps & Docker<div class="bar"><div class="fill" style="width:90%"></div></div></div>
+<div class="skill">Kafka & Zookeeper<div class="bar"><div class="fill" style="width:85%"></div></div></div>
+<div class="skill">Elasticsearch & Kibana<div class="bar"><div class="fill" style="width:88%"></div></div></div>
+<div class="skill">AWS & Linux<div class="bar"><div class="fill" style="width:82%"></div></div></div>
+<div class="skill">Databases<div class="bar"><div class="fill" style="width:80%"></div></div></div>
 
 </section>
 
@@ -138,44 +128,101 @@ AI and LLM systems.
 
 <div class="card">
 <h4>Software Developer — Yakshna Technologies</h4>
+<p>Apr 2025 — Present</p>
 <p>Full Stack Java Developer & DevOps Engineer</p>
 <ul>
-<li>Built scalable backend systems using Java & Spring Boot</li>
-<li>Containerized services using Docker</li>
-<li>Worked with Linux server environments</li>
-<li>Implemented MITRE ATT&CK mapping & mitigation models</li>
-<li>Handled Elasticsearch pipelines</li>
-<li>Worked on AI & LLM integrations</li>
+<li>Developed Spring Boot microservices</li>
+<li>Dockerized deployments</li>
+<li>Kafka streaming pipelines</li>
+<li>MITRE ATT&CK security mapping</li>
+<li>Elastic security analytics stack</li>
+<li>AWS & Linux automation</li>
 </ul>
 </div>
 
 <div class="card">
 <h4>Java Developer — C1 Technologies</h4>
-<p>Mar 2023 — Present</p>
-<p>Developed enterprise web apps using Java, Spring, MySQL, REST APIs, AWS.</p>
+<p>Mar 2023 — Mar 2025</p>
+<p>Enterprise web platforms using Spring, MySQL, REST APIs, AWS.</p>
 </div>
 
 </section>
 
 <section id="projects">
-<h3 class="section-title">Projects</h3>
+<h3 class="section-title">Key Projects</h3>
 
 <div class="grid">
 
 <div class="card">
+<h4>CYTACS — Cyber Security Application (MITRE ATT&CK)</h4>
+<ul>
+<li>Built backend threat-detection microservices using Java & Spring Boot</li>
+<li>Kafka & Zookeeper data pipelines</li>
+<li>Integrated Elasticsearch, Kibana, Fleet Server</li>
+<li>AWS cloud deployment & Linux automation</li>
+</ul>
+</div>
+
+<div class="card">
 <h4>E-Commerce Platform</h4>
-<p>Spring Boot, React, MySQL, REST APIs — scalable architecture.</p>
+<p>Spring Boot + React + REST architecture</p>
 </div>
 
 <div class="card">
 <h4>Health Insurance Platform</h4>
-<p>Policy & claims backend with optimized API services.</p>
+<p>Policy & claims microservice backend</p>
 </div>
 
-<div class="card">
-<h4>Security Threat Mapping</h4>
-<p>MITRE ATT&CK technique mapping & mitigation framework.</p>
 </div>
+</section>
+
+<section id="tech">
+<h3 class="section-title">Technology Stack</h3>
+
+<div class="grid">
+
+<div class="card"><b>Backend</b>
+<ul class="tech-list">
+<li>Java Spring Boot Microservices</li>
+<li>Hibernate</li>
+</ul></div>
+
+<div class="card"><b>Databases</b>
+<ul class="tech-list">
+<li>MySQL</li>
+<li>MongoDB</li>
+<li>Redis</li>
+</ul></div>
+
+<div class="card"><b>DevOps & Cloud</b>
+<ul class="tech-list">
+<li>Docker</li>
+<li>Kafka</li>
+<li>Zookeeper</li>
+<li>AWS / AWS CLI</li>
+<li>Linux</li>
+<li>GitHub</li>
+<li>Azure DevOps</li>
+</ul></div>
+
+<div class="card"><b>Monitoring</b>
+<ul class="tech-list">
+<li>Elasticsearch</li>
+<li>Kibana</li>
+<li>Fleet Server</li>
+</ul></div>
+
+<div class="card"><b>Frontend</b>
+<ul class="tech-list">
+<li>HTML CSS JavaScript</li>
+</ul></div>
+
+<div class="card"><b>Testing & Tools</b>
+<ul class="tech-list">
+<li>JUnit</li>
+<li>Tomcat</li>
+<li>REST / SOAP APIs</li>
+</ul></div>
 
 </div>
 </section>
@@ -191,9 +238,7 @@ BE Civil — Vels University (2017–2021)
 <h3 class="section-title">Contact</h3>
 <p>Email: aravindhwork153@gmail.com</p>
 <p>Phone: 8428047390</p>
-<p>
-<a href="https://github.com/Arno-dorain153">GitHub</a>
-</p>
+<p><a href="https://github.com/Arno-dorain153">GitHub Profile</a></p>
 </section>
 
 <footer>
